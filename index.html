@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Vincent van Gogh</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+  }
+  #container {
+    width: 800px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+  }
+  #header {
+    background-color: #dde9ff;
+    text-align: center;
+    padding: 10px;
+  }
+  #aside {
+    background-color: #ffd2f9;
+    height: 400px;
+    width: 200px;
+    float: left;
+    text-align: center;
+    padding-top: 20px;
+  }
+  #content {
+    background-color: #fdfdd1;
+    height: 400px;
+    width: 600px;
+    float: left;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: justify;
+  }
+  #footer {
+    background-color: #dde9ff;
+    clear: both;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+  }
+  button {
+    display: block;
+    width: 150px;
+    margin: 10px auto;
+    padding: 8px;
+    border: none;
+    background-color: #c08bdc;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #a567c2;
+  }
+</style>
+</head>
+<body>
+  <div id="container">
+    <div id="header">
+      <h1>Vincent van Gogh</h1>
+    </div>
+
+    <div id="aside">
+      <b>Temas</b>
+      <button onclick="cargarTexto('info1.txt')">Biografía</button>
+      <button onclick="cargarTexto('info2.txt')">Obras</button>
+      <button onclick="cargarTexto('info3.txt')">Cartas</button>
+    </div>
+
+    <div id="content">
+      <img src="inicios.jpg" width="200" style="float:right; margin:10px;">
+      <p>En esta página web podrás adentrarte en la vida y obra de Vincent van Gogh, uno de los artistas más influyentes
+      y emblemáticos de la historia del arte universal. Haz clic en los botones del menú lateral para conocer más sobre su biografía,
+      sus obras y sus cartas personales.</p>
+    </div>
+
+    <div id="footer">
+      Karla Lizeth Torres Mata — 23690139 ISC
+    </div>
+  </div>
+
+  <script>
+    function cargarTexto(archivo) {
+      const xhr = new XMLHttpRequest();
+      xhr.open("GET", archivo, true);
+      xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4 && xhr.status === 200) {
+          document.getElementById("content").innerHTML = xhr.responseText;
+        }
+      };
+      xhr.send();
+    }
+  </script>
+</body>
+</html>
