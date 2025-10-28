@@ -1,0 +1,4 @@
+<h2>Cartas Personales</h2>
+<img src="obra1.jpg" width="100" style="float:left; margin:10px; border-radius:10px;">
+<p>Van Gogh escribió más de 800 cartas, muchas de ellas dirigidas a su hermano Theo. En ellas expresó sus pensamientos sobre el arte, la vida y su lucha interna.</p>
+<p>Estas cartas ofrecen una mirada íntima a su sensibilidad y pasión artística, siendo hoy un valioso testimonio de su proceso creativo.</p>

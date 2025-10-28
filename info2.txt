@@ -1,0 +1,7 @@
+<h2>Principales Obras</h2>
+<p>Sus obras reflejan una profunda conexión con la naturaleza y una visión muy personal del color y la forma.</p>
+<img src="obra1.jpg" width="100" style="float:left; margin:10px; border-radius:10px;">
+<img src="obra2.jpg" width="100" style="float:center; margin:10px; border-radius:10px;">
+<img src="obra4.jpg" width="100" style="float:left; margin:10px; border-radius:10px;">
+<img src="obra5.jpg" width="100" style="float:left; margin:10px; border-radius:10px;">
+

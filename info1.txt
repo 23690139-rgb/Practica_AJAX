@@ -1,0 +1,5 @@
+<h2>Biografía de Van Gogh</h2>
+<img src="biografia.jpg" width="100" style="float:left; margin:10px; border-radius:10px;">
+<p>Vincent van Gogh nació el 30 de marzo de 1853 en Zundert, Países Bajos. Fue un pintor postimpresionista cuya obra tuvo una profunda influencia en el arte del siglo XX. 
+Durante su vida, creó más de 900 cuadros y 1,100 dibujos.</p>
+<p>A pesar de su genialidad, enfrentó dificultades emocionales y económicas. Su estilo se caracteriza por pinceladas intensas y colores vibrantes que expresan emoción y movimiento.</p>
